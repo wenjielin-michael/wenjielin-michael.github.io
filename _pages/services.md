@@ -12,7 +12,9 @@ Journal
 * Pattern Recognition
 * IEEE Transactions on Industrial Informatics
 * Information Sciences
+* Information Processing and Management
 * Health Systems
+* Journal of Responsible Technology
 
 Conference
 ======
