@@ -10,8 +10,10 @@ author_profile: true
 Journal
 ======
 * Pattern Recognition
+* IEEE Robotics and Automation Letters (RA-L)
 * IEEE Transactions on Industrial Informatics
 * Information Sciences
+* NLP Journal
 * Information Processing and Management
 * Health Systems
 * Journal of Responsible Technology
