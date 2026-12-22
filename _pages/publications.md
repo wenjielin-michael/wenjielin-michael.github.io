@@ -6,7 +6,10 @@ author_profile: true
 ---
 
 ## Selected Publications
-<b> [REFLEX: Metacognitive Reasoning for Reflective Zero-Shot Robotic Planning with Large Language Models](https://arxiv.org/abs/2505.14899)</b><br>
+<b> [CarlHOI: Counterfactual Predictive Imagination for Generalizable Multi-Humanoid Object Interaction under Constrained Environments](https://arxiv.org/abs/2611.29749)</b><br>
+<i>Under Review</i>
+
+<b> [REFLEX: Metacognitive Reasoning for Reflective Zero-Shot Robotic Planning with Large Language Models](https://ieeexplore.ieee.org/abstract/document/11776457)</b><br>
 <i>IROS 2026</i>
 
 <b>[LLM4Sweat: A Trustworthy Large Language Model for Hyperhidrosis Support](https://arxiv.org/abs/2508.15192)</b><br>
