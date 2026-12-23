@@ -34,6 +34,7 @@ Awards and Honors
 
 Teaching Experience
 ======
+* *CNIT 483 Applied Machine Learning (Purdue University)*, Fall 2025, TA
 * *CNIT 272 Database Fundamentals (Purdue University)*, Spring 2025. TA
 * *CNIT 272 Database Fundamentals (Purdue University)*, Fall 2024. TA
 
