@@ -22,6 +22,7 @@ Conference
 ======
 * AAAI 2027
 * ICRA 2027
+* WWW 2027
 * AAAI 2026
 * IROS 2026
 * IEEE-UV 2022, 2024, 2026
