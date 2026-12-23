@@ -12,8 +12,6 @@ I'm Wenjie Lin, currently a first-year Ph.D. student in Computer and Information
 
 Previously, I got my master's degree in Mechanical Engineering (Robotics and Control) at Columbia University. Before joining Columbia, I obtained my bachelor’s degree in Safety Engineering at University of Science and Technology Beijing (USTB) and used to study in UC Berkeley and UCLA as an exchange student in Mechanical Engineering. 
 
-In addition, I am a big fan of wake surfing, tennis, basketball, reading, guitar and singing!
-
 Please feel free to contact me if you are interested in my previous work!
 
 News
